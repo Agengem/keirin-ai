@@ -1,6 +1,467 @@
 {
-  "updated_at": "2026-12-18 00:24:34 JST",
+  "updated_at": "2026-12-18 08:22:47 JST",
   "display_date": "2026年12月18日(Fri)",
-  "status": "no_venues_found",
-  "venues": []
+  "status": "ok",
+  "venues": [
+    {
+      "code": "28",
+      "slug": "tachikawa",
+      "name": "立川",
+      "races": [
+        {
+          "r": 1,
+          "race_id": "282026121801",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 2,
+          "race_id": "282026121802",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 3,
+          "race_id": "282026121803",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 4,
+          "race_id": "282026121804",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 5,
+          "race_id": "282026121805",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 6,
+          "race_id": "282026121806",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 7,
+          "race_id": "282026121807",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 8,
+          "race_id": "282026121808",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 9,
+          "race_id": "282026121809",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 10,
+          "race_id": "282026121810",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 11,
+          "race_id": "282026121811",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 12,
+          "race_id": "282026121812",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        }
+      ]
+    },
+    {
+      "code": "44",
+      "slug": "ogaki",
+      "name": "大垣",
+      "races": [
+        {
+          "r": 1,
+          "race_id": "442026121801",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 2,
+          "race_id": "442026121802",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 3,
+          "race_id": "442026121803",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 4,
+          "race_id": "442026121804",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 5,
+          "race_id": "442026121805",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 6,
+          "race_id": "442026121806",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 7,
+          "race_id": "442026121807",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 8,
+          "race_id": "442026121808",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 9,
+          "race_id": "442026121809",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 10,
+          "race_id": "442026121810",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 11,
+          "race_id": "442026121811",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 12,
+          "race_id": "442026121812",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        }
+      ]
+    },
+    {
+      "code": "75",
+      "slug": "matsuyama",
+      "name": "松山",
+      "races": [
+        {
+          "r": 1,
+          "race_id": "752026121801",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 2,
+          "race_id": "752026121802",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 3,
+          "race_id": "752026121803",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 4,
+          "race_id": "752026121804",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 5,
+          "race_id": "752026121805",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 6,
+          "race_id": "752026121806",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 7,
+          "race_id": "752026121807",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 8,
+          "race_id": "752026121808",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 9,
+          "race_id": "752026121809",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 10,
+          "race_id": "752026121810",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 11,
+          "race_id": "752026121811",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 12,
+          "race_id": "752026121812",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        }
+      ]
+    },
+    {
+      "code": "85",
+      "slug": "sasebo",
+      "name": "佐世保",
+      "races": [
+        {
+          "r": 1,
+          "race_id": "852026121801",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 2,
+          "race_id": "852026121802",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 3,
+          "race_id": "852026121803",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 4,
+          "race_id": "852026121804",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 5,
+          "race_id": "852026121805",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 6,
+          "race_id": "852026121806",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 7,
+          "race_id": "852026121807",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 8,
+          "race_id": "852026121808",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 9,
+          "race_id": "852026121809",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 10,
+          "race_id": "852026121810",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 11,
+          "race_id": "852026121811",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        },
+        {
+          "r": 12,
+          "race_id": "852026121812",
+          "start_time": "",
+          "status": "発売中",
+          "result_3tan": "",
+          "payout": "",
+          "players": []
+        }
+      ]
+    }
+  ]
 }
