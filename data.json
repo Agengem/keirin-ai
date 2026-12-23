@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23 22:49:20 JST",
-  "display_date": "2026年12月23日(Wed)",
+  "updated_at": "2026-12-24 00:29:34 JST",
+  "display_date": "2026年12月24日(Thu)",
   "status": "ok",
   "venues": [
     {
-      "code": "56",
-      "slug": "kishiwada",
-      "name": "岸和田",
+      "code": "26",
+      "slug": "seibuen",
+      "name": "西武園",
       "races": [
         {
           "r": 1,
-          "race_id": "562026122301",
+          "race_id": "262026122401",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -19,7 +19,7 @@
         },
         {
           "r": 2,
-          "race_id": "562026122302",
+          "race_id": "262026122402",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -28,7 +28,7 @@
         },
         {
           "r": 3,
-          "race_id": "562026122303",
+          "race_id": "262026122403",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -37,7 +37,7 @@
         },
         {
           "r": 4,
-          "race_id": "562026122304",
+          "race_id": "262026122404",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -46,7 +46,7 @@
         },
         {
           "r": 5,
-          "race_id": "562026122305",
+          "race_id": "262026122405",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -55,7 +55,7 @@
         },
         {
           "r": 6,
-          "race_id": "562026122306",
+          "race_id": "262026122406",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -64,7 +64,7 @@
         },
         {
           "r": 7,
-          "race_id": "562026122307",
+          "race_id": "262026122407",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -73,7 +73,7 @@
         },
         {
           "r": 8,
-          "race_id": "562026122308",
+          "race_id": "262026122408",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -82,7 +82,7 @@
         },
         {
           "r": 9,
-          "race_id": "562026122309",
+          "race_id": "262026122409",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -91,7 +91,7 @@
         },
         {
           "r": 10,
-          "race_id": "562026122310",
+          "race_id": "262026122410",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -100,7 +100,7 @@
         },
         {
           "r": 11,
-          "race_id": "562026122311",
+          "race_id": "262026122411",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -109,7 +109,7 @@
         },
         {
           "r": 12,
-          "race_id": "562026122312",
+          "race_id": "262026122412",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -119,13 +119,13 @@
       ]
     },
     {
-      "code": "61",
-      "slug": "tamano",
-      "name": "玉野",
+      "code": "47",
+      "slug": "matsusaka",
+      "name": "松阪",
       "races": [
         {
           "r": 1,
-          "race_id": "612026122301",
+          "race_id": "472026122401",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -134,7 +134,7 @@
         },
         {
           "r": 2,
-          "race_id": "612026122302",
+          "race_id": "472026122402",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -143,7 +143,7 @@
         },
         {
           "r": 3,
-          "race_id": "612026122303",
+          "race_id": "472026122403",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -152,7 +152,7 @@
         },
         {
           "r": 4,
-          "race_id": "612026122304",
+          "race_id": "472026122404",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -161,7 +161,7 @@
         },
         {
           "r": 5,
-          "race_id": "612026122305",
+          "race_id": "472026122405",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -170,7 +170,7 @@
         },
         {
           "r": 6,
-          "race_id": "612026122306",
+          "race_id": "472026122406",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -179,7 +179,7 @@
         },
         {
           "r": 7,
-          "race_id": "612026122307",
+          "race_id": "472026122407",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -188,7 +188,7 @@
         },
         {
           "r": 8,
-          "race_id": "612026122308",
+          "race_id": "472026122408",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -197,7 +197,7 @@
         },
         {
           "r": 9,
-          "race_id": "612026122309",
+          "race_id": "472026122409",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -206,7 +206,7 @@
         },
         {
           "r": 10,
-          "race_id": "612026122310",
+          "race_id": "472026122410",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -215,7 +215,7 @@
         },
         {
           "r": 11,
-          "race_id": "612026122311",
+          "race_id": "472026122411",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -224,7 +224,7 @@
         },
         {
           "r": 12,
-          "race_id": "612026122312",
+          "race_id": "472026122412",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -234,13 +234,13 @@
       ]
     },
     {
-      "code": "75",
-      "slug": "matsuyama",
-      "name": "松山",
+      "code": "86",
+      "slug": "beppu",
+      "name": "別府",
       "races": [
         {
           "r": 1,
-          "race_id": "752026122301",
+          "race_id": "862026122401",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -249,7 +249,7 @@
         },
         {
           "r": 2,
-          "race_id": "752026122302",
+          "race_id": "862026122402",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -258,7 +258,7 @@
         },
         {
           "r": 3,
-          "race_id": "752026122303",
+          "race_id": "862026122403",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -267,7 +267,7 @@
         },
         {
           "r": 4,
-          "race_id": "752026122304",
+          "race_id": "862026122404",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -276,7 +276,7 @@
         },
         {
           "r": 5,
-          "race_id": "752026122305",
+          "race_id": "862026122405",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -285,7 +285,7 @@
         },
         {
           "r": 6,
-          "race_id": "752026122306",
+          "race_id": "862026122406",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -294,7 +294,7 @@
         },
         {
           "r": 7,
-          "race_id": "752026122307",
+          "race_id": "862026122407",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -303,7 +303,7 @@
         },
         {
           "r": 8,
-          "race_id": "752026122308",
+          "race_id": "862026122408",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -312,7 +312,7 @@
         },
         {
           "r": 9,
-          "race_id": "752026122309",
+          "race_id": "862026122409",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -321,7 +321,7 @@
         },
         {
           "r": 10,
-          "race_id": "752026122310",
+          "race_id": "862026122410",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -330,7 +330,7 @@
         },
         {
           "r": 11,
-          "race_id": "752026122311",
+          "race_id": "862026122411",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
@@ -339,7 +339,7 @@
         },
         {
           "r": 12,
-          "race_id": "752026122312",
+          "race_id": "862026122412",
           "start_time": "",
           "status": "発売中",
           "result_3tan": "",
